@@ -1,7 +1,7 @@
 # Vaishnavi Saxena
 Electrical engineer || I.E.T. Lucknow || Enthusiastic about Data Science
 
-## Hey Folks! 👋 :eyes:
+## Hello Folks! 👋 :eyes:
 
 - 🔭 I’m currently working on **Python projects**.
 
