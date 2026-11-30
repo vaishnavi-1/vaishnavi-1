@@ -1,5 +1,5 @@
 # Vaishnavi Saxena
-Electrical engineer |TU Darmstadt | I.E.T. Lucknow || Enthusiastic about Data Science
+Electrical engineer | TU Darmstadt | I.E.T. Lucknow || Enthusiastic about Data Science
 
 ## Hello Folks! 👋 :eyes:
 
